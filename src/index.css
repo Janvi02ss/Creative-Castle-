@@ -1,0 +1,337 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-wordmark: "Barlow Condensed", "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-cream: #FFF9F2;
+  --color-charcoal: #29252B;
+  --color-pink: #E65AA6;
+  --color-pink-deep: #B2477F;
+  --color-lemon: #F4F16A;
+  --color-blush: #F7E5EF;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #FFF9F2;
+    color: #29252B;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-wordmark {
+    font-family: var(--font-wordmark);
+  }
+
+  :focus-visible {
+    outline: 2px solid #B2477F;
+    outline-offset: 3px;
+  }
+}
+
+/* Marquee */
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+/* Soft drifting ambient background blobs */
+@keyframes ambient-drift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(18px, -14px, 0) scale(1.06);
+  }
+}
+
+@keyframes ambient-drift-reverse {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-16px, 14px, 0) scale(1.05);
+  }
+}
+
+/* Sweeping organic wave path */
+@keyframes wave-sway {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(-2%, 8px, 0);
+  }
+}
+
+/* Navbar staggered link entrance */
+@keyframes nav-item-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* Hero kinetic word entrance & highlight brush sweep */
+@keyframes word-rise {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 26px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes highlight-sweep {
+  0% {
+    transform: scaleX(0);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+/* Services semicircle tick-ring & pulse animation */
+@keyframes arch-dash-march {
+  0% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: -48;
+  }
+}
+
+@keyframes arch-glow-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  50% {
+    transform: scale(1.025);
+    opacity: 1;
+  }
+}
+
+/* Service glyph continuous micro-animations */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes float-bob {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -5px, 0);
+  }
+}
+
+@keyframes card-tilt-shift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(3px, -3px, 0) rotate(4deg);
+  }
+}
+
+@keyframes ui-slide {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(5px, 0, 0);
+  }
+}
+
+@keyframes qr-scan-line {
+  0%, 100% {
+    transform: translate3d(0, 8px, 0);
+    opacity: 0.35;
+  }
+  50% {
+    transform: translate3d(0, 146px, 0);
+    opacity: 0.95;
+  }
+}
+
+/* Footer "writing the C" stroke-draw and logo rise reveal */
+@keyframes c-draw-write {
+  0% {
+    stroke-dashoffset: 460;
+    opacity: 1;
+  }
+  65% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+}
+
+@keyframes footer-logo-rise {
+  0% {
+    opacity: 0.15;
+    transform: translate3d(0, 16px, 0) scale(0.92);
+  }
+  60% {
+    opacity: 1;
+    transform: translate3d(0, -2px, 0) scale(1.02);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes footer-logo-float {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -5px, 0);
+  }
+}
+
+.animate-marquee {
+  animation: marquee-scroll 26s linear infinite;
+}
+
+.animate-ambient-drift {
+  animation: ambient-drift 11s ease-in-out infinite;
+}
+
+.animate-ambient-drift-reverse {
+  animation: ambient-drift-reverse 13s ease-in-out infinite;
+}
+
+.animate-wave-sway {
+  animation: wave-sway 9s ease-in-out infinite;
+}
+
+.animate-nav-item {
+  animation: nav-item-in 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-word-rise {
+  display: inline-block;
+  animation: word-rise 620ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-highlight-sweep {
+  transform-origin: left center;
+  animation: highlight-sweep 750ms 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-arch-dash {
+  animation: arch-dash-march 2.4s linear infinite;
+}
+
+.animate-arch-pulse {
+  transform-origin: center bottom;
+  animation: arch-glow-pulse 4.5s ease-in-out infinite;
+}
+
+.animate-spin-slow {
+  animation: spin-slow 12s linear infinite;
+  transform-origin: center;
+}
+
+.animate-float-bob {
+  animation: float-bob 3.6s ease-in-out infinite;
+}
+
+.animate-card-tilt-shift {
+  animation: card-tilt-shift 3.8s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.animate-ui-slide {
+  animation: ui-slide 3.2s ease-in-out infinite;
+}
+
+.animate-qr-scan {
+  animation: qr-scan-line 3.4s ease-in-out infinite;
+}
+
+.animate-c-write {
+  stroke-dasharray: 460;
+  stroke-dashoffset: 460;
+  animation: c-draw-write 1.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-footer-rise {
+  animation: footer-logo-rise 1.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-footer-float {
+  animation: footer-logo-float 4.8s ease-in-out infinite;
+}
+
+.reveal-section {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  transition:
+    opacity 500ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 500ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-section.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-marquee,
+  .animate-ambient-drift,
+  .animate-ambient-drift-reverse,
+  .animate-wave-sway,
+  .animate-nav-item,
+  .animate-word-rise,
+  .animate-highlight-sweep,
+  .animate-arch-dash,
+  .animate-arch-pulse,
+  .animate-spin-slow,
+  .animate-float-bob,
+  .animate-card-tilt-shift,
+  .animate-ui-slide,
+  .animate-qr-scan,
+  .animate-c-write,
+  .animate-footer-rise,
+  .animate-footer-float {
+    animation: none;
+  }
+
+  .reveal-section {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

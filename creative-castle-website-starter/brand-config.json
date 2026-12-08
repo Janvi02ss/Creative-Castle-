@@ -1,0 +1,76 @@
+{
+  "brand_name": "Creative Castle",
+  "founder": "Janvi Gupta",
+  "positioning": "An emerging, community-driven creative design studio.",
+  "brand_vision": "Build a creative community where designers, founders and curious minds can connect, exchange ideas, collaborate and grow together.",
+  "logo_asset": "assets/creative-castle-logo-original.webp",
+  "founder_photo_asset": "assets/janvi-gupta-founder-photo.jpg",
+  "logo_handling": {
+    "must_use_original_file": true,
+    "do_not_redraw": true,
+    "do_not_recolour": true,
+    "do_not_crop_or_distort": true,
+    "do_not_change_wordmark_or_symbol": true,
+    "preserve_transparency": true,
+    "preserve_aspect_ratio": true,
+    "recommended_display": "Use the supplied full logo image as-is. Scale proportionally. On dark or visually busy backgrounds, place it on a suitable clean light/pink brand surface only if needed for legibility; do not edit the logo artwork."
+  },
+  "founder_photo_handling": {
+    "must_use_supplied_photo": true,
+    "do_not_generate_replacement": true,
+    "do_not_retouch_or_change_appearance": true,
+    "recommended_display": "Use the supplied photograph in the About / Founder section. CSS cropping with object-fit: cover is acceptable for responsive layout, but do not alter the original image file."
+  },
+  "palette": {
+    "primary_pink": "#E65AA6",
+    "lemon_yellow": "#F4F16A",
+    "warm_cream": "#FFF9F2",
+    "charcoal": "#29252B",
+    "white": "#FFFFFF",
+    "soft_blush": "#F7E5EF",
+    "usage": "Pink and lemon yellow are signature accents taken as approximate visual references from the supplied logo. Balance them with cream, white and charcoal for a polished, professional website."
+  },
+  "sampled_logo_palette_reference": [
+    {
+      "hex": "#000000",
+      "pixel_count": 2379700
+    },
+    {
+      "hex": "#E55CA3",
+      "pixel_count": 1088023
+    },
+    {
+      "hex": "#E29996",
+      "pixel_count": 139202
+    },
+    {
+      "hex": "#E55CA1",
+      "pixel_count": 33218
+    },
+    {
+      "hex": "#E25CA3",
+      "pixel_count": 25029
+    },
+    {
+      "hex": "#B2477F",
+      "pixel_count": 19364
+    },
+    {
+      "hex": "#000002",
+      "pixel_count": 3356
+    },
+    {
+      "hex": "#0C0003",
+      "pixel_count": 2604
+    }
+  ],
+  "style_keywords": [
+    "minimal editorial",
+    "premium but approachable",
+    "playful details",
+    "community-driven",
+    "strong typography",
+    "generous whitespace",
+    "subtle motion"
+  ]
+}

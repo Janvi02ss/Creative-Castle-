@@ -1,0 +1,93 @@
+{
+  "navigation": [
+    "Home",
+    "About",
+    "Services",
+    "Work",
+    "Community",
+    "Contact"
+  ],
+  "hero": {
+    "eyebrow": "A CREATIVE SPACE FOR IDEAS",
+    "headline": "Ideas deserve to be designed differently.",
+    "description": "We turn ideas into meaningful visual experiences through design, creativity and collaboration.",
+    "primary_cta": "Explore our work",
+    "secondary_cta": "Let's collaborate",
+    "brand_line": "DESIGN. CONNECT. CREATE.",
+    "supporting_line": "Good ideas grow better together."
+  },
+  "about": {
+    "heading": "Meet the mind behind Creative Castle.",
+    "name": "Janvi Gupta",
+    "role": "Founder & Aspiring UI/UX Designer",
+    "education": "Pursuing a Master's in Visual Experimental Design at Karnavati University.",
+    "body": "Hey, I'm Janvi Gupta! I'm an aspiring UI/UX designer currently pursuing my Master's in Visual Experimental Design at Karnavati University. An ambivert by nature, I enjoy exploring ideas, experimenting with visuals and connecting with people. My interests lie in graphic design, brand identity, UI/UX design and creating meaningful digital experiences. Beyond designing, I have a bigger vision: to build a creative community where designers, founders and curious minds can connect, exchange ideas, collaborate on projects and grow together. Creative Castle is my first step towards turning that vision into reality. I'm open to exciting projects, creative collaborations and opportunities to connect with like-minded people."
+  },
+  "services": [
+    {
+      "name": "Logo Design",
+      "description": "Distinctive logos that give brands a recognisable identity."
+    },
+    {
+      "name": "Brand Identity",
+      "description": "Visual systems, brand guidelines and brand collaterals."
+    },
+    {
+      "name": "UI/UX Design",
+      "description": "Thoughtful interfaces and user-focused digital experiences."
+    },
+    {
+      "name": "Website Design",
+      "description": "Aesthetic, functional and responsive website experiences."
+    },
+    {
+      "name": "Social Media Design & Marketing",
+      "description": "Social media creatives and visual communication for digital platforms."
+    },
+    {
+      "name": "Print Design",
+      "description": "Business cards, brochures, packaging and other printed collaterals."
+    }
+  ],
+  "work": {
+    "heading": "A little creativity, a lot of possibilities.",
+    "instruction": "Create a portfolio grid with clearly marked editable placeholders until real project images, titles and descriptions are supplied. Never invent completed client work or claim placeholder projects are real."
+  },
+  "community": {
+    "heading": "More than a design studio. A community of creators.",
+    "body": "We believe creativity grows when people come together. Creative Castle aims to bring designers, founders and creative thinkers under one roof to share ideas, collaborate on projects and build meaningful connections.",
+    "pillars": [
+      "Connect with designers",
+      "Meet founders and startups",
+      "Collaborate on creative projects",
+      "Exchange ideas and knowledge",
+      "Grow together"
+    ]
+  },
+  "collaboration": {
+    "heading": "Have an idea? Let's make it happen.",
+    "options": [
+      "Have a project? Let's work together.",
+      "Are you a designer? Let's collaborate.",
+      "Are you a founder? Let's build something."
+    ]
+  },
+  "contact": {
+    "heading": "Let's get connected!",
+    "intro": "Have a project, collaboration or just want to say hello? I'd love to hear from you.",
+    "fields": [
+      "Name",
+      "Email address",
+      "Subject",
+      "Message"
+    ],
+    "closing": "Let's build a community. Let's get connected.",
+    "instagram": "ADD_INSTAGRAM_URL",
+    "email": "ADD_CONTACT_EMAIL",
+    "qr_code": "ADD_INSTAGRAM_QR_CODE"
+  },
+  "footer": {
+    "tagline": "Designed with creativity, built with connections.",
+    "copyright": "© 2026 Creative Castle. All Rights Reserved."
+  }
+}
